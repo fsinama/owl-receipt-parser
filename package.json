@@ -1,0 +1,55 @@
+{
+  "name": "owl-receipt-parser",
+  "version": "0.1.0",
+  "description": "Modular parser normalizing heterogeneous bank exports and receipts into a clean, testable JSON schema.",
+  "license": "MIT",
+  "author": "Florian Sinama",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsinama/owl-receipt-parser.git"
+  },
+  "keywords": [
+    "bank",
+    "csv",
+    "ofx",
+    "qif",
+    "camt.053",
+    "receipt",
+    "parser",
+    "json-schema"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "owl-receipt-parser": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "schema",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "lint": "biome check . && tsc -p tsconfig.json",
+    "format": "biome check --write .",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.20.8",
+    "ajv": "^8.20.0",
+    "typescript": "^7.0.2"
+  }
+}

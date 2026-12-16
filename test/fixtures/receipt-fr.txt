@@ -1,0 +1,18 @@
+BOULANGERIE DU PORT
+12 quai des Exemples
+75000 PARIS
+SIRET 000 000 000 00000
+
+Le 13/01/2026 à 08:42   Ticket 004512
+
+2 x Croissant                 2,40 A
+Baguette tradition            1,35 A
+Café allongé                  1,80 B
+
+SOUS-TOTAL                    5,55
+TVA 5,5% sur 3,55             0,20
+TVA 10% sur 1,64              0,16
+TOTAL TTC                     5,55 €
+
+CB SANS CONTACT               5,55
+Merci de votre visite

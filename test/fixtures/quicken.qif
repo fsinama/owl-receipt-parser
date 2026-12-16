@@ -1,0 +1,23 @@
+!Type:Bank
+D1/15'26
+T-4.75
+PAcme Coffee
+MLatte
+^
+D1/16'26
+T2,500.00
+PPayroll Example Corp
+N1042
+^
+D1/31'26
+T-120.00
+PRent
+SHousing
+$-100.00
+SUtilities
+$-20.00
+^
+!Type:Cat
+NHousing
+E
+^
