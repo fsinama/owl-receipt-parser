@@ -1,0 +1,10 @@
+ACME HARDWARE #12
+01/15/2026 14:03
+
+Hammer                      $12.99
+Nails 2in x 3                $8.97
+Subtotal                    $21.96
+Tax 8.25%                    $1.81
+Total                       $23.77
+CASH                        $25.00
+CHANGE                       $1.23
